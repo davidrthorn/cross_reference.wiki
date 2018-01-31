@@ -1,5 +1,3 @@
-<img src="/images/Panel_small.png" width="220px">
-
 # Cross Reference for Google Docs
 
 Cross Reference is a free Google Docs add-on that allows users to label equations, figures and tables and then refer to them within the text body. The add-on takes care of numbering these elements and updating labels and references to match. It also allows users to choose the text and style of their labels and references.

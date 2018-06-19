@@ -25,7 +25,7 @@ References are contained in the body of the text and they refer to labelled elem
 
 | **Label** | **Reference** |
 |------|------|
-| <img src="/davidrthorn/cross_reference/images/figur.png" width="400px"> | <img src="/davidrthorn/cross_reference/images/fig.png" width="400px"> |
+| <img src="/davidrthorn/cross_reference/blob/master/images/figur.png" width="400px"> | <img src="/davidrthorn/cross_reference/blob/master/images/fig.png" width="400px"> |
 
 ### How do I create labels and references?
 
